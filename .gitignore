@@ -1,0 +1,19 @@
+
+# Vivado - file temporanei
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.jou
+*.log
+*.backup.*
+*.pb
+*.wdb
+*.str
+
+# File temporanei e backup
+*.tmp
+*.bak
+*.swp
