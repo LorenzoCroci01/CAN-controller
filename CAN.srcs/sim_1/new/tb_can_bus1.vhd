@@ -293,7 +293,7 @@ begin
     -- FILTER CONFIG
     
     -- nodo A riceve ID nodo B
-    ram_write_a(x"32","00001000"); -- 0x193
+    ram_write_b(x"32","00001000"); -- 0x193
     ram_write_a(x"76","00001000"); -- 0x3B3
 
     -- nodo B riceve ID nodo A
